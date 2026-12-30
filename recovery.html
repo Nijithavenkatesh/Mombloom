@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mombloom | Recovery Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="recovery.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <a href="index.html" class="logo">Mombloom</a>
+      <p class="menu-heading">MENU</p>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="nav-item"><span>⌂</span> Dashboard</a>
+        <a href="recovery.html" class="nav-item active"><span>♡</span> Recovery</a>
+        <a href="mood.html" class="nav-item"><span>☻</span> Mood Tracker</a>
+        <a href="sleep.html" class="nav-item"><span>☾</span> Sleep Tracker</a>
+        <a href="wellness.html" class="nav-item"><span>✧</span> Daily Wellness</a>
+        <a href="history.html" class="nav-item"><span>▤</span> Health History</a>
+        <a href="profile.html" class="nav-item"><span>◉</span> Mother Profile</a>
+        <a href="appointments.html" class="nav-item"><span>▣</span> Appointments</a>
+        <a href="insights.html" class="nav-item"><span>▥</span> Wellness Insights</a>
+        <a href="support.html" class="nav-item"><span>?</span> Help &amp; Support</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="support-card"><div class="support-icon">♡</div><h3>Remember, Mama</h3><p>Your well-being deserves attention too.</p></div>
+        <p class="sidebar-footer">Mombloom © 2026</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="page-label">YOUR PERSONAL SPACE</p><h2>Recovery Tracker</h2></div>
+        <a class="back-link" href="index.html">← Dashboard</a>
+      </header>
+
+      <section class="page-intro">
+        <p class="page-eyebrow">PHYSICAL WELLNESS</p>
+        <h1>Your recovery journey matters. ♡</h1>
+        <p>Take a moment to record how your body is feeling. Your entries can help you remember changes and discuss them with your healthcare professional.</p>
+      </section>
+
+      <section class="panel">
+        <h2>How is your body feeling today?</h2>
+        <p class="muted">Record what you experience. This tracker does not assess or diagnose your health.</p>
+        <form id="recoveryForm" class="page-form" data-store="mombloomRecoveryEntries">
+          <label for="recoveryDate">Date</label>
+          <input id="recoveryDate" name="date" type="date" required>
+
+          <label for="painLevel">Physical discomfort</label>
+          <select id="painLevel" name="discomfort" required>
+            <option value="">Select an option</option>
+            <option>None</option><option>Mild</option><option>Moderate</option><option>Severe</option>
+          </select>
+
+          <label for="painLocation">Where do you feel discomfort?</label>
+          <select id="painLocation" name="location">
+            <option value="">Select an area (optional)</option>
+            <option>Abdomen</option><option>Back</option><option>Pelvic area</option>
+            <option>Breast</option><option>Stitches or incision area</option><option>Other</option>
+          </select>
+
+          <label for="bleeding">Bleeding changes</label>
+          <select id="bleeding" name="bleeding" required>
+            <option value="">Select an option</option>
+            <option>No bleeding</option><option>Light</option><option>Moderate</option>
+            <option>Heavy</option><option>Not applicable</option>
+          </select>
+
+          <label for="energyLevel">How would you describe your physical energy?</label>
+          <select id="energyLevel" name="energy">
+            <option value="">Select an option</option>
+            <option>Very low</option><option>Low</option><option>Moderate</option><option>Good</option><option>High</option>
+          </select>
+
+          <label for="recoveryNotes">Additional notes</label>
+          <textarea id="recoveryNotes" name="notes" placeholder="Write anything you would like to remember..."></textarea>
+
+          <button type="submit">Save recovery entry</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Previous recovery entries</h2>
+        <div id="entryList" data-list="mombloomRecoveryEntries"></div>
+      </section>
+
+      <section class="panel recovery-safety">
+        <h2>A gentle health reminder</h2>
+        <p>Heavy bleeding, chest pain, difficulty breathing, severe headache or vision changes need urgent medical assessment. Do not wait to record these symptoms in the tracker. Contact a healthcare professional if you are concerned about your recovery.</p>
+      </section>
+
+      <footer class="page-footer"><h3>Mombloom</h3><p>Supporting mothers, one day at a time.</p><small>Mombloom is a wellness tracking tool, not a substitute for professional medical care.</small></footer>
+    </main>
+  </div>
+  <script src="pages.js"></script>
+</body>
+</html>

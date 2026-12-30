@@ -1,0 +1,11 @@
+/* Recovery page additions. Shared layout and form styling live in pages.css. */
+.recovery-safety {
+  background: #fff8ed;
+  border-color: #f0dfc3;
+}
+.recovery-safety h2 { color: #8b6234; }
+.recovery-safety p { color: #846f54; line-height: 1.75; }
+#recoveryForm button { width: fit-content; }
+@media (max-width: 600px) {
+  #recoveryForm button { width: 100%; }
+}

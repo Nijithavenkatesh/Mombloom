@@ -1,0 +1,31 @@
+/* Additional styles for Mombloom's remaining pages.
+   Keep your existing style.css; this file adds page-specific styling. */
+.page-intro { margin: 28px 0 24px; }
+.page-eyebrow { color:#397ca5; font-size:12px; font-weight:700; letter-spacing:1.5px; margin:0 0 8px; }
+.page-intro h1 { color:#193b59; margin:0 0 8px; font-size:clamp(26px,3vw,36px); }
+.page-intro > p:last-child, .muted { color:#647b8d; line-height:1.6; }
+.panel { background:#fff; border:1px solid #dce8f0; border-radius:18px; padding:24px; margin:18px 0; box-shadow:0 8px 25px rgba(25,59,89,.06); }
+.panel h2 { color:#193b59; margin:0 0 16px; font-size:20px; }
+.page-form { display:grid; gap:11px; max-width:760px; }
+.page-form label { color:#193b59; font-weight:600; margin-top:8px; }
+.page-form input,.page-form select,.page-form textarea { width:100%; box-sizing:border-box; padding:13px 14px; border:1px solid #d4e1eb; border-radius:10px; background:#f8fbfd; color:#193b59; font:inherit; }
+.page-form textarea { min-height:105px; resize:vertical; }
+.page-form button { margin-top:14px; padding:14px 18px; border:0; border-radius:10px; background:#193b59; color:#fff; font-weight:650; cursor:pointer; }
+.page-form button:hover { background:#397ca5; }
+.form-message { color:#39734f; min-height:1em; margin:2px 0 0; }
+.entry-card { border:1px solid #e1eaf0; background:#f7fafc; padding:15px 17px; border-radius:12px; margin:12px 0; color:#193b59; }
+.entry-card p { margin:5px 0; line-height:1.5; overflow-wrap:anywhere; }
+.entry-card .entry-date { font-weight:700; }
+.empty-state { color:#6b8090; padding:12px 0; }
+.back-link { color:#397ca5; text-decoration:none; font-weight:650; }
+.summary-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:13px; }
+.summary-tile { background:#f1f7fb; border:1px solid #dce8f0; border-radius:13px; padding:17px; }
+.summary-tile strong { display:block; color:#193b59; font-size:27px; }
+.summary-tile span { color:#60798b; font-size:13px; }
+.faq details { border-bottom:1px solid #e4edf2; padding:15px 0; color:#193b59; }
+.faq details:last-child { border-bottom:0; }
+.faq summary { cursor:pointer; font-weight:700; }
+.faq details p { color:#61798a; line-height:1.6; }
+.page-footer { margin-top:35px; padding:24px 0 10px; color:#193b59; }
+.page-footer p,.page-footer small { color:#6b8090; }
+@media(max-width:760px) { .panel { padding:18px; } .page-intro { margin-top:20px; } .back-link { font-size:13px; } }

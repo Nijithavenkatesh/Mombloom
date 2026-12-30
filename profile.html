@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mombloom | Mother Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <a href="index.html" class="logo">Mombloom</a>
+      <p class="menu-heading">MENU</p>
+      <nav class="sidebar-nav"><a href="index.html" class="nav-item"><span>⌂</span> Dashboard</a>
+<a href="recovery.html" class="nav-item"><span>♡</span> Recovery</a>
+<a href="mood.html" class="nav-item"><span>☻</span> Mood Tracker</a>
+<a href="sleep.html" class="nav-item"><span>☾</span> Sleep Tracker</a>
+<a href="wellness.html" class="nav-item"><span>✧</span> Daily Wellness</a>
+<a href="history.html" class="nav-item"><span>▤</span> Health History</a>
+<a href="profile.html" class="nav-item active"><span>◉</span> Mother Profile</a>
+<a href="appointments.html" class="nav-item"><span>▣</span> Appointments</a>
+<a href="insights.html" class="nav-item"><span>▥</span> Wellness Insights</a>
+<a href="support.html" class="nav-item"><span>?</span> Help & Support</a></nav>
+      <div class="sidebar-bottom">
+        <div class="support-card"><div class="support-icon">♡</div><h3>Remember, Mama</h3><p>Your well-being deserves attention too.</p></div>
+        <p class="sidebar-footer">Mombloom © 2026</p>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="page-label">YOUR PERSONAL SPACE</p><h2>Mother Profile</h2></div>
+        <a class="back-link" href="index.html">← Dashboard</a>
+      </header>
+      <section class="page-intro"><p class="page-eyebrow">Your personal space</p><h1>Mother Profile</h1><p>Add basic details to personalise your Mombloom experience.</p></section>
+      
+<section class="panel">
+  <form id="profileForm" class="page-form" data-store="mombloomProfile">
+    <label for="motherName">Your name</label><input id="motherName" name="name" type="text" maxlength="80" placeholder="Enter your name">
+    <label for="birthDate">Childbirth date</label><input id="birthDate" name="birthDate" type="date">
+    <label for="birthType">Birth details (optional)</label><select id="birthType" name="birthType"><option value="">Prefer not to say</option><option>Vaginal birth</option><option>Caesarean birth</option><option>Other / prefer not to say</option></select>
+    <label for="profilePreference">What would you like Mombloom to focus on?</label><select id="profilePreference" name="preference"><option value="">Choose a preference</option><option>Physical recovery</option><option>Emotional well-being</option><option>Rest and sleep</option><option>Daily self-care</option><option>All areas</option></select>
+    <button type="submit">Save profile</button><p class="form-message" aria-live="polite"></p>
+  </form>
+</section>
+
+      <footer class="page-footer"><h3>Mombloom</h3><p>Supporting mothers, one day at a time.</p><small>Mombloom is a wellness tracking tool, not a substitute for professional medical care.</small></footer>
+    </main>
+  </div>
+  <script src="pages.js"></script>
+</body>
+</html>
